@@ -6,13 +6,14 @@
     </head>
     <body>
         <header>
-            <p>this is our store</p>
+            {% sections "header-group" %}
         </header>
             <main>
                 {{ content_for_layout}}
             </main>
         <footer>
-            copyright 
+            {% sections "footer-group" %}
         </footer>
     </body>
 </html>
+{% sections 'header-group' %}

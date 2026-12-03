@@ -1,0 +1,13 @@
+{
+    "name" : "Footer Group",
+    "type" : "footer", 
+    "sections" : {
+        "main" : {
+            "type" : "footer",
+            "settings" : {}
+        }
+    }, 
+    "order" : [
+        "main", 
+    ]
+}
