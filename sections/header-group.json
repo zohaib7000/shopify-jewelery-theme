@@ -1,3 +1,4 @@
+
 /*
  * ------------------------------------------------------------
  * IMPORTANT: The contents of this file are auto-generated.
@@ -15,13 +16,6 @@
       "type": "header",
       "settings": {}
     },
-    "announcement-bar": {
-      "type": "announcement-bar",
-      "settings": {}
-    }
   },
-  "order": [
-    "announcement-bar","main"
-  ]
+  "order": ["main"]
 }
-
