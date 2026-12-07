@@ -1,18 +1,30 @@
+
 <!DOCTYPE html>
-<html lang="en">
-    <head>
-        <meta charset="UTF-8">
-        {% render 'theme-variables' %}
-    </head>
-    <body>
-        <header>
-            {% sections "header-group" %}
-        </header>
-            <main>
-                {{ content_for_layout}}
-            </main>
-        <footer>
-            {% sections "footer-group" %}
-        </footer>
-    </body>
+<html lang="{{ request.locale.iso_code }}">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>{{ page_title }}</title>
+
+    {{ content_for_header }}
+
+    {% render 'theme-variables' %}
+  </head>
+
+  <body>
+
+    <header>
+      {% sections 'header-group' %}
+    </header>
+
+    <main id="MainContent">
+      {{ content_for_layout }}
+    </main>
+
+    <footer>
+      {% sections 'footer-group' %}
+    </footer>
+
+  </body>
 </html>
